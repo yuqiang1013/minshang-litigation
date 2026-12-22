@@ -22,7 +22,7 @@ python3 -m http.server 8080
 ## 部署
 
 - Cloudflare Pages：<https://minshang-litigation.pages.dev/>
-- GitHub Pages：仓库 Settings → Pages → Source 选 `main` 分支根目录
+- GitHub Pages：<https://yuqiang1013.github.io/minshang-litigation/>（仓库 Settings → Pages → Source 选 `main` 分支根目录）
 
 ## 说明
 
